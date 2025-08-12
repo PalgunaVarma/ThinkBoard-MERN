@@ -15,6 +15,7 @@
     "clsx": "^2.1.1",
     "framer-motion": "^12.23.12",
     "lucide-react": "^0.539.0",
+    "mern-stack": "file:..",
     "react": "^19.1.1",
     "react-audio-voice-recorder": "^2.2.0",
     "react-avatar": "^5.0.4",
